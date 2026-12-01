@@ -1,4 +1,3 @@
-using System.Text.Json.Serialization;
 
 Console.WriteLine("=== Create your character ===");
 
